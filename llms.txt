@@ -224,7 +224,7 @@ A mechanism is resolved when it gets what it is for and can switch off. Cor list
 A1 names three patterns as the highest risk. This is what A1 says about each.
 
 1. AI companions (M3, Social Bonding, https://cor.demismatch.com/mechanism.html#M3)
-> AI companion products fail the resolution-check for M3: the M3 resolution condition is reliable human co-regulation, which an AI cannot supply regardless of conversational quality. Recommendation: AI companions should route toward human connection, never replace it.
+> AI companion products fail the resolution-check for M3: the M3 resolution condition is reliable human co-regulation, which no AI today supplies, however good its conversation. It is not in the room, it does not depend on you, and it has no stake in your survival or your children. Recommendation: AI companions should route toward human connection, never replace it.
 > Source: Cor, application A1
 
 2. Status and engagement optimization (M5, Status Monitoring, https://cor.demismatch.com/mechanism.html#M5)
