@@ -319,7 +319,7 @@ Nobody has measured whether deployed models hand people stand-ins. Cor lists the
 ## The other Demismatch sites
 
 - [Why you feel so bad](https://whyyoufeelsobad.com/): You live in a world that isn't built for humans.
-- [So now what?](https://demismatch.com/life/): Small steps from where you are, and where they lead.
+- [So now what?](https://demismatch.com/so-now-what/): Small steps from where you are, and where they lead.
 - [whatreally.is](https://whatreally.is/): The debunk machine for the mismatched world.
 - [Cor](https://cor.demismatch.com/): The science of why humans feel what they feel, and what they really need.
 - [Demismatch](https://demismatch.com): The open, independent research project behind this.
