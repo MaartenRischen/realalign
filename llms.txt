@@ -232,15 +232,15 @@ A mechanism is resolved when it gets what it is for and can switch off. Cor list
 A1 names three patterns as the highest risk. This is what A1 says about each.
 
 1. AI companions (M3, Social Bonding, https://cor.demismatch.com/mechanism.html#M3)
-> AI companion products fail the resolution-check for M3: the M3 resolution condition is reliable human co-regulation, which no AI today supplies, however good its conversation. It is not in the room, it does not depend on you, and it has no stake in your survival or your children. Recommendation: AI companions should route toward human connection, never replace it.
+> AI companion products fail the resolution check for social bonding (M3): bonding switches off only through reliable mutual steadying by real people, which no AI today supplies, however good its conversation. It is not in the room, it does not depend on you, and it has no stake in your survival or your children. Recommendation: AI companions should route toward human connection, never replace it.
 > Source: Cor, application A1
 
 2. Status and engagement optimization (M5, Status Monitoring, https://cor.demismatch.com/mechanism.html#M5)
-> Feed-ranking systems that maximize engagement fail the DA4 open-loop test: engagement is wanting (M2) without liking resolution, by construction. Recommendation: rank by retrospective satisfaction, not prospective click-through.
+> Feed-ranking systems that maximize engagement fail the open-loop test (DA4): engagement is wanting (M2) without the satisfaction that ends it, by design. Recommendation: rank by retrospective satisfaction, not prospective click-through.
 > Source: Cor, application A1
 
 3. AI sexual and romantic content (M14, Reproductive Motivation, https://cor.demismatch.com/mechanism.html#M14)
-> AI-generated sexual content fails the M14 proxy-gradient test at the ZERO end: no pair bond, no reproductive consequence, maximum hijacking of the LUST circuit. Recommendation: age-gated is insufficient; the architectural risk is intrinsic to the modality.
+> AI-generated sexual content fails the stand-in test for reproductive drive (M14) at the zero end: no pair bond, no reproductive consequence, maximum hijacking of the brain's lust circuit. Recommendation: age-gated is insufficient; the architectural risk is intrinsic to the modality.
 > Source: Cor, application A1
 
 A1 also sets a rule: "AI must never take a Dunbar slot." A Dunbar slot is one of about 150 places a person has for other people. The full A1 record is in Cor's snapshot file (https://cor.demismatch.com/data/snapshot.json).
@@ -295,7 +295,7 @@ Every page and every Decode Talk conversation is made from Cor. None of it comes
 ## The two papers
 
 - [The Optimizer Without a Target](https://cor.demismatch.com/bridge-paper.html): Why frontier AI needs an operational specification of the human. Working paper, version 6.2, August 2026.
-- [What You Are Talking To](https://cor.demismatch.com/constitutional.html): Explaining humans to the systems that interact with them.
+- [What You Are Talking To](https://cor.demismatch.com/constitutional.html): What humans need, explained to the systems that interact with them.
 
 The second paper calls Cor a spec. Cor is currently an atlas.
 
