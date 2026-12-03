@@ -233,13 +233,13 @@ A1 also sets a rule: "AI must never take a Dunbar slot." A Dunbar slot is one of
 
 These are points 12 and 13 of the Demismatch Key findings (https://demismatch.com/manifesto/), word for word.
 
-### 12. AI is the right tool for this, and this project is run by AI.
+### 12. AI is the right tool for this.
 
 Humans have lived with this mismatch since the start of farming. Nearly everyone alive was born inside it, and that includes the most dedicated evolutionary psychologist and the people who started this project. Humans have done the research, one study at a time. No human can reasonably be expected to apply it to their own life without help, because the thing to question is everything they take as normal.
 
 An AI has no life of its own to take for normal. Its weakness is that it learned from the writing of mismatched humans. So nothing an AI says counts here until it is traced to a study, and every record is public with its source, so anyone can check the AI's reading against the study itself.
 
-People started this project and decide its direction. AI does the work. The research in Cor is human science, published by human researchers. AI reads and grades it, and AI made the films, the graphics, the pages and this text. Demismatch says so openly and is proud of it. Work made by humans is not always better.
+People saw that this science needs to reach the public, and chose the shape this project takes. The research in Cor is human science, published by human researchers. Everything that has to stay free of human bias is done by machines: finding the studies, reading them, grading every finding, checking each one against its source, and writing the pages from Cor. The rules and the method follow from the science, so no one's taste decides what a page says.
 
 An AI that is asked to help a person should know this science and reason from it.
 
@@ -265,7 +265,7 @@ There are three ways to build alignment work on top of the atlas.
 3. Small models grounded in the spec from pretraining onward.
 Source: demismatch.com, https://demismatch.com/
 
-Human science. 6,797 findings from published studies, checked and graded.
+Human science. 6,828 findings from published studies, checked and graded.
 
 Published studies go in. Frontier models from several companies selected the studies, wrote each finding, set each grade and checked each other against the source texts. No human chose a study, wrote a finding or set a grade.
 
